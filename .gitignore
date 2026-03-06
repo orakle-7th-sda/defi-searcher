@@ -1,0 +1,11 @@
+# Real credentials — never commit
+config/config.go
+
+# Build output
+defi-searcher
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
